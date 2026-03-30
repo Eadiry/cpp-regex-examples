@@ -19,27 +19,6 @@ Example: \d+ → matches one or more digits
 
 ---
 
-## ⚙️ Requirements
-
-- C++11 or later
-- Compiler: g++
-
-Compile example: g++ -std=c++11 file.cpp -o run
-./run
-
----
-
-## 📂 Project Structure
-
-src/
-├── 01_validation.cpp
-├── 02_search.cpp
-├── 03_multiple_matches.cpp
-├── 04_replace.cpp
-└── 05_email_validation.cpp
-
----
-
 ## 🧪 Examples
 
 ### 1. Validation (Course Code)
